@@ -12,10 +12,10 @@ Type 4: AC-coupled solar PV and AC-coupled diesel genset:
 
 ## Control modes
 
-|Mode |Grid Former(s)        |Genset coupling    |Control philosophy   |
-|:---:|:--------------------:|:-----------------:|---------------------|
-|1    |Battery converter     | DC (Type 1 & 2)   |Battery dominant, genset backup on cycle charging control      |
-|2    |Single changing master| AC (Type 3 & 4)   |Battery dominant, genset backup on cycle charging control      |
-|3    |Single changing master| AC (Type 3 & 4)   |Battery dominant, genset backup on load following control      |
-|4    |Genset                | AC (Type 3 & 4)   |Genset dominant, battery charged by solar and discharged daily |
-|5    |Genset                | AC (Type 3 & 4)   |Genset dominant, battery charged by solar on ramp-rate control |
+|Mode |Grid Former(s)        |Genset coupling      |Control philosophy   |
+|:---:|:--------------------:|:-------------------:|---------------------|
+|1    |Battery converter     | DC (Type 1 & 2)     |Battery dominant, genset backup on cycle charging control      |
+|2    |Single changing master| AC (Type 3 & 4)     |Battery dominant, genset backup on cycle charging control      |
+|3    |Single changing master| AC (Type 3 & 4)     |Battery dominant, genset backup on load following control      |
+|4    |Genset                | AC (Type 3 & 4)     |Genset dominant, battery charged by solar and discharged daily |
+|5    |Genset                | AC (Type 3 & 4)     |Genset dominant, battery charged by solar on ramp-rate control |
