@@ -18,7 +18,9 @@ In this control mode, the battery forms the grid and is the dominant contributor
 
 ### Control Mode 2: Mixed master, genset cycle charging (AC coupled)
 
-In this control mode, both the battery and genset can form the grid, although interchangeably (single changing master). Like in mode 1, this is battery dominant control mode where the genset acts as a backup unit and only operates when the battery state of charge is low or when the load exceeds the battery converter rating. As in mode 1, the genset operates in cycle charging mode.
+In this control mode, both the battery and genset can form the grid, although interchangeably, i.e. a single changing master control structure where the designated master changes depending on operation condition. Similar to control mode 1, this is typically a battery dominant control mode where the genset acts as a backup unit and only operates when the battery state of charge is low or when the load exceeds the battery converter rating. As in mode 1, the genset operates in cycle charging mode.
+
+**Application Example**: SMA Sunny Island system. Under normal operation, the Sunny Island battery converter is the grid former and designated master unit. When the genset is activated, the battery converter switches to grid-following control and the genset becomes the grid former. The genset only ever operates in cycle charging mode, i.e. there is never any load sharing between the genset and battery converter.
 
 ### Control Mode 3: Mixed master, genset load following (AC coupled)
 
