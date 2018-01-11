@@ -1,3 +1,5 @@
+[[Home|Home]]
+
 ### GUI Reference
 
 * [[Project Tab|Project Tab]]
