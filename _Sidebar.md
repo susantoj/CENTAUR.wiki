@@ -1,6 +1,6 @@
 [[Home|Home]]
 
-### GUI Reference
+### User Reference
 
 * [[Project Tab|Project Tab]]
 * [[Loads Tab|Loads Tab]]
