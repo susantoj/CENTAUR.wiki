@@ -1,4 +1,4 @@
-![screenshot of battery tab](https://github.com/susantoj/CENTAUR/blob/master/media/batery_tab.png?raw=true) <!-- .element height="20%" width="20%" -->
+![screenshot of battery tab](https://github.com/susantoj/CENTAUR/blob/master/media/battery_tab.png?raw=true) <!-- .element height="20%" width="20%" -->
 
 ## Battery Configuration
 
