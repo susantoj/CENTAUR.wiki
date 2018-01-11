@@ -12,6 +12,7 @@
 ### Engine Reference
 
 * [[Program Structure and Flow|Program Structure and Flow]]
+* [[Model Descriptions|Model Descriptions]]
 * [[PV-Battery-Genset Control Modes|PV Battery Genset Control Modes]]
 * [[PV-Battery-Genset Topologies|PV Battery Diesel Topologies]]
 
