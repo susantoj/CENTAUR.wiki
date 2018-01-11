@@ -6,4 +6,5 @@
 * Calculate output of solar PV to include tilt angle and azimuth
 
 ## Longer Term
+* Create component library based on standard vendor data
 * Allow for spatial definition of hybrid system and mini-grid. Compute power flows at each simulation step to determine mini-grid voltage profiles and network losses. This will facilitate proper analysis of centralised vs distributed generation and loads.
