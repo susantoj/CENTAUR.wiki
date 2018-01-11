@@ -1,5 +1,3 @@
-**UNDER CONSTRUCTION**
-
 Welcome to the CENTAUR wiki!
 
 CENTAUR is a python-based hybrid power system simulation program with a functional and lighweight GUI. It can be used for the design and simulation of hybrid solar PV-battery-diesel microgrids and is intended for both research and practical/commercial purposes. In particular, CENTAUR was originally designed as an open source platform to trial and experiment with novel control operating modes / strategies in a solar PV-battery-genset system. 
