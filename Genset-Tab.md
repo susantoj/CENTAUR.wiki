@@ -1,6 +1,6 @@
 ![screenshot of genset tab](https://github.com/susantoj/CENTAUR/blob/master/media/genset_tab.png?raw=true) <!-- .element height="20%" width="20%" -->
 
-## Battery Configuration
+## Generator Configuration
 
 * **No. generators**: number of gensets (in parallel)
 * **Nominal capacity**: nominal capacity (in kW) of each genset
