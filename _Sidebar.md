@@ -1,4 +1,4 @@
-### Graphical User Interface
+### GUI Reference
 
 * [[Project Tab|Project Tab]]
 * [[Loads Tab|Loads Tab]]
