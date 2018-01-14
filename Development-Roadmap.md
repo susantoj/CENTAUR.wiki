@@ -1,5 +1,5 @@
 ## Near Term
-* Estimate hourly ambient temperatures
+* Estimate hourly ambient temperatures and calculate cell temperatures properly
 * Add generator efficiency curve (rather than single efficiency value)
 * Implement API to NASA SSE to automatically download solar resource and temperatures
 * Calculate load shedding and dump loading requirements
