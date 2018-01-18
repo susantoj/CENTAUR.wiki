@@ -25,5 +25,5 @@ There are 12 rows in the data table that represent the calendar months of the ye
 ## Solar PV Configuration
 
 * **Tilt angle**: tilt angle of the PV array (degrees)
-* **Azimuth angle**: azimuth of the PV array (degrees)
+* **Azimuth angle**: azimuth of the PV array (degrees). 0 degrees = south facing, 180 degrees = north facing, 90 degrees = west facing, -90 degrees = east facing
 * **Albedo**: [albedo](https://en.wikipedia.org/wiki/Albedo) (or ground reflectance) of the ground around the PV array (pu). Typical values: Fresh asphalt = 0.04, Bare soil = 0.17, Green Grass = 0.25, Desert Sand = 0.40, Fresh Snow = 0.80 - 0.90
