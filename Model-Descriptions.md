@@ -30,7 +30,7 @@ Finally, the PV system output is calculated by the following equation:
 
 P_sys = Gt x P_stc x k_temp x k_env x k_man x k_eff
 
-where Gt is the irradiation incident on a tilted surface (in Wh/m2), P_stc is the nominal PV array capacity at STC (in Wp), k_temp is the temperature derating (in per unit), k_env is the [[Solar-PV-Tab#solar-pv-system|environmental derating]] (in per unit), k_man is the [[Solar-PV-Tab#solar-pv-system|manufacturer tolerance derating]] (in per unit) and k_eff is the efficiency of the inverter / charge controller (in per unit).
+where Gt is the irradiation incident on a tilted surface (in Wh/m2), P_stc is the nominal PV array capacity at STC (in Wp), k_temp is the temperature derating (in per unit), k_env is the [[environmental derating|Solar-PV-Tab#solar-pv-system]] (in per unit), k_man is the [[manufacturer tolerance derating|Solar-PV-Tab#solar-pv-system]] (in per unit) and k_eff is the efficiency of the inverter / charge controller (in per unit).
 
 ## Battery Charge Model
 
