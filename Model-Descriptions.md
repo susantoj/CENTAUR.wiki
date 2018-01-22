@@ -16,11 +16,11 @@ The daily radiation values are then used to create sequences of hourly radiation
 
 The output of the complete solar PV system (including the PV array, wiring and inverter / charge controller) is calculated as follows:
 
-+ J. E. Hay, [Solar energy system design: The impact of mesoscale variations in solar radiation](https://doi.org/10.1080/07055900.1983.9649161), 
++ J. E. Hay, ["Solar energy system design: The impact of mesoscale variations in solar radiation"](https://doi.org/10.1080/07055900.1983.9649161), 
 Atmosphere-Ocean, vol. 21, 2, pp. 138-157, 1983
-+ J. E. Hay, [Calculation of solar irradiances for inclined surfaces: Validation of selected hourly and daily models](https://doi.org/10.1080/07055900.1986.9649238), Atmosphere-Ocean, vol. 24, 1, pp. 16-41, 1986
++ J. E. Hay, ["Calculation of solar irradiances for inclined surfaces: Validation of selected hourly and daily models"](https://doi.org/10.1080/07055900.1986.9649238), Atmosphere-Ocean, vol. 24, 1, pp. 16-41, 1986
 + D. T. Reindl, and  W. A.  Beckman,  and  J. A.  Duffie, ["Diffuse fraction correlations"](https://doi.org/10.1016/0038-092X(90)90060-P), Solar Energy, vol. 45:1, 1990   
-+ T.M.  Klucher,  [Evaluation of models to predict insolation on tilted surfaces](https://doi.org/10.1016/0038-092X(79)90110-5), Solar Energy, vol. 23:2, pp. 111-114, 1979
++ T.M.  Klucher,  ["Evaluation of models to predict insolation on tilted surfaces"](https://doi.org/10.1016/0038-092X(79)90110-5), Solar Energy, vol. 23:2, pp. 111-114, 1979
 
 ## Battery Charge Model
 
