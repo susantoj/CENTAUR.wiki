@@ -19,7 +19,7 @@ There are 12 rows in the data table that represent the calendar months of the ye
 * **PV inverter AC output**: the rated AC capacity of the inverter (for AC coupled systems)
 * **Power temperature coefficient**: the module temperature derating factor (from PV module datasheet)
 * **Environmental derating factor**: correction factor to allow for dirt and soiling. Guidance from AS/NZS 4509.2, typical factors are 1.0 = clean, 0.95 = moderate soiling, 0.90 = heavy soiling / dusty
-* **Manufacturer tolerance factor**: derating factor to allow for manufacturer tolerances in power output (typically 5%)
+* **Manufacturer tolerance factor**: derating factor to allow for manufacturer tolerances in power output (typically 0.95)
 * **Inverter / SCC efficiency**: conversion efficiency of the inverter (AC coupled) or solar charge controller (DC coupled)
 
 ## Solar PV Configuration
